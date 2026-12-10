@@ -1,0 +1,15 @@
+# Runtime files (the app keeps these in %APPDATA%\ClaudeUsageBar, but just in case)
+*.log
+config.json
+session.dat
+.credentials.json
+
+# Release archives
+*.zip
+
+# OS and editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
